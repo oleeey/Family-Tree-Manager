@@ -1,0 +1,10 @@
+digraph FamilyTree
+{
+  "Little Bobby Robinson [1]" -> "John Robinson [2]";
+  "Little Bobby Robinson [1]" -> "Jane Robinson [3]";
+  "John Robinson [2]" -> "Mr. Robinson [4]";
+  "John Robinson [2]" -> "Mrs. Robinson [5]";
+  "Jane Robinson [3]" -> "Mr. Robinson [4]";
+  "Jane Robinson [3]" -> "Mrs. Robinson [5]";
+  "Mrs. Robinson [5]" -> "Celebrity No. 6 [6]";
+}
